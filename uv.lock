@@ -416,7 +416,7 @@ lint = [{ name = "ruff", specifier = "~=0.17.6" }]
 test = [{ name = "pytest", specifier = "~=9.2.0" }]
 tox = [
     { name = "tox", specifier = "~=4.67.19" },
-    { name = "tox-gh", specifier = "~=1.9.4" },
+    { name = "tox-gh", specifier = "~=1.9.6" },
 ]
 type = [{ name = "mypy", specifier = "~=2.4.1" }]
 
@@ -453,14 +453,14 @@ wheels = [
 
 [[package]]
 name = "tox-gh"
-version = "1.9.4"
+version = "1.9.6"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "tox" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/21/de/a8ae6300b7fb9a74a93fd2bd13b7efe2d6e7f33a5740bf0622fbc1ab3bc2/tox_gh-1.9.4.tar.gz", hash = "sha256:638ea56ee12f6d533cfa4447fd0a2453b6e4aa513139d8600c0d4fcbafc90e42", size = 12906, upload-time = "2026-11-18T00:29:40.663Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/d0/af/b3056cbbacbb359a25dc1d1b46ead908dfb0d897992cfbf671e1705c79f8/tox_gh-1.9.6.tar.gz", hash = "sha256:48d516f744ef32ea2b00af3ce34461804775ea76da7e163a2db2df5a170ad571", size = 13856, upload-time = "2026-12-09T02:22:43.794Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/cb/71/001c607dcfb5ff004a153a8f00be74802c65c65db405855b00b9a8b6d7f9/tox_gh-1.9.4-py3-none-any.whl", hash = "sha256:5712ec2c8cf8063698285cfe174db82506913262af1c46dec5af17e8e651243f", size = 68600, upload-time = "2026-11-18T00:29:39.42Z" },
+    { url = "https://files.pythonhosted.org/packages/71/12/07892dbe39e0c167af8422fd7032f8c88145d668215517730f6c9dd8e526/tox_gh-1.9.6-py3-none-any.whl", hash = "sha256:446c7aaa576d26ddc7cc256650b7efc40d42639bfcf90ea857743200b5241e8b", size = 69028, upload-time = "2026-12-09T02:22:42.669Z" },
 ]
 
 [[package]]
